@@ -46,6 +46,7 @@ Compilation of resources found around the web connected with Machine Learning, D
 -   [Awesome Natual Language Processing](https://github.com/keon/awesome-nlp)
 -   [All awesome lists](https://github.com/sindresorhus/awesome)
 -   [Machine Learning Salon](http://www.machinelearningsalon.org/index.html) - compilation of resources by Jacqueline Isabelle Forien
+-   [BotsTest](https://botstest.com/) - Locate robotics datasets, models, and evaluation benchmarks for embodied AI, with links to the original sources.
 -   [Reddit PhD-level ML courses](https://www.reddit.com/r/MachineLearning/comments/51qhc8/phdlevel_courses/)
 -   [35 Free Online Books on Machine Learning](https://dzone.com/articles/35-free-online-books-machine)
 -   [Geekbooks - a lot of free (older than 2016) and paid (3$/month, newer) great books on various IT topics](https://www.geekbooks.me/)
